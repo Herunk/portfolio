@@ -1,0 +1,27 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7" />
+      <stop offset="0.5" stop-color="#38BDF8" />
+      <stop offset="1" stop-color="#34D399" />
+    </linearGradient>
+    <radialGradient id="r" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(840 200) rotate(130) scale(520 420)">
+      <stop stop-color="white" stop-opacity="0.28" />
+      <stop offset="1" stop-color="white" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="#0B0B10" />
+  <rect x="28" y="28" width="1144" height="619" rx="22" fill="url(#g)" fill-opacity="0.12" stroke="url(#g)" stroke-opacity="0.45" />
+  <rect x="28" y="28" width="1144" height="619" rx="22" fill="url(#r)" />
+  <g opacity="0.9">
+    <path d="M192 232C192 216.536 204.536 204 220 204H596C611.464 204 624 216.536 624 232V248C624 263.464 611.464 276 596 276H220C204.536 276 192 263.464 192 248V232Z" fill="white" fill-opacity="0.18"/>
+    <path d="M192 316C192 300.536 204.536 288 220 288H520C535.464 288 548 300.536 548 316V332C548 347.464 535.464 360 520 360H220C204.536 360 192 347.464 192 332V316Z" fill="white" fill-opacity="0.14"/>
+    <path d="M192 400C192 384.536 204.536 372 220 372H464C479.464 372 492 384.536 492 400V416C492 431.464 479.464 444 464 444H220C204.536 444 192 431.464 192 416V400Z" fill="white" fill-opacity="0.10"/>
+  </g>
+  <text x="192" y="520" font-family="ui-sans-serif, system-ui, Segoe UI, Roboto" font-size="28" fill="white" fill-opacity="0.78">
+    Project Screenshot
+  </text>
+  <text x="192" y="558" font-family="ui-sans-serif, system-ui, Segoe UI, Roboto" font-size="18" fill="white" fill-opacity="0.55">
+    Replace this placeholder with your real image
+  </text>
+</svg>
